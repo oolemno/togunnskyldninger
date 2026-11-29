@@ -1,11 +1,11 @@
 {
-  "oppdatert": "2026-11-29T02:27:05+00:00",
+  "oppdatert": "2026-11-29T04:27:48+00:00",
   "antall_situasjoner": 66120,
-  "antall_rader": 70323,
+  "antall_rader": 70324,
   "samler_siden": "2026-09-09T09:51:35+00:00",
-  "sist_sett": "2026-11-29T02:27:04+00:00",
+  "sist_sett": "2026-11-29T04:27:47+00:00",
   "tapte_vogner": 17327,
-  "uten_oppgitt_grunn": 570,
+  "uten_oppgitt_grunn": 571,
   "kun_informasjon": 7808,
   "per_selskap": {
     "GCO": 23406,
@@ -43,12 +43,12 @@
     "buss_for_tog": 1083
   },
   "uten_grunn_per_paavirkning": {
-    "innstilt": 534,
+    "innstilt": 535,
     "faerre_vogner": 36
   },
   "arsaker_uplanlagt": {
     "vi mangler et togsett": 4678,
-    "en signalfeil": 1091,
+    "en signalfeil": 1090,
     "en tidligere stans": 462,
     "vi mangler personell": 398,
     "arbeid på sporet": 350,
