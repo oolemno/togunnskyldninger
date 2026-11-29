@@ -1,12 +1,12 @@
 {
-  "oppdatert": "2026-11-29T16:20:24+00:00",
-  "antall_situasjoner": 66462,
-  "antall_rader": 70709,
+  "oppdatert": "2026-11-29T16:25:30+00:00",
+  "antall_situasjoner": 66463,
+  "antall_rader": 70712,
   "samler_siden": "2026-09-09T09:51:35+00:00",
-  "sist_sett": "2026-11-29T16:20:24+00:00",
+  "sist_sett": "2026-11-29T16:25:30+00:00",
   "tapte_vogner": 17357,
   "uten_oppgitt_grunn": 574,
-  "kun_informasjon": 7841,
+  "kun_informasjon": 7843,
   "per_selskap": {
     "GCO": 23545,
     "NSB": 14953,
@@ -19,7 +19,7 @@
     "NOR": 884,
     "FLT": 847,
     "TRO": 748,
-    "FIN": 543,
+    "FIN": 544,
     "GOA": 370,
     "VOT": 254,
     "AKT": 164,
@@ -40,7 +40,7 @@
     "faerre_vogner": 4335,
     "innstilt": 3878,
     "forsinket": 1601,
-    "buss_for_tog": 1116
+    "buss_for_tog": 1114
   },
   "uten_grunn_per_paavirkning": {
     "innstilt": 538,
