@@ -1,15 +1,15 @@
 {
-  "oppdatert": "2026-12-03T22:20:25+00:00",
-  "antall_situasjoner": 71381,
-  "antall_rader": 75892,
+  "oppdatert": "2026-12-03T22:25:29+00:00",
+  "antall_situasjoner": 71386,
+  "antall_rader": 75897,
   "samler_siden": "2026-09-09T09:51:35+00:00",
-  "sist_sett": "2026-12-03T22:20:24+00:00",
+  "sist_sett": "2026-12-03T22:25:28+00:00",
   "tapte_vogner": 19207,
-  "uten_oppgitt_grunn": 602,
+  "uten_oppgitt_grunn": 606,
   "kun_informasjon": 8307,
   "per_selskap": {
     "GCO": 25173,
-    "NSB": 16161,
+    "NSB": 16162,
     "RUT": 9746,
     "MOR": 5538,
     "SKY": 3119,
@@ -20,7 +20,7 @@
     "FLT": 871,
     "TRO": 782,
     "FIN": 605,
-    "GOA": 383,
+    "GOA": 387,
     "VOT": 278,
     "INN": 176,
     "AKT": 171,
@@ -38,12 +38,12 @@
   },
   "paavirkning": {
     "faerre_vogner": 4798,
-    "innstilt": 4135,
+    "innstilt": 4140,
     "forsinket": 1706,
     "buss_for_tog": 1159
   },
   "uten_grunn_per_paavirkning": {
-    "innstilt": 565,
+    "innstilt": 569,
     "faerre_vogner": 37
   },
   "arsaker_uplanlagt": {
@@ -65,7 +65,7 @@
     "vi venter på personell": 71,
     "strømproblemer": 52,
     "en brann ved sporet": 35,
-    "feil på en kjøreledning": 30,
+    "feil på en kjøreledning": 31,
     "det har gått et ras på strekningen": 25,
     "en feil i kommunikasjonssystemet": 24,
     "andre tog er innstilt": 8,
