@@ -1,14 +1,14 @@
 {
-  "oppdatert": "2026-12-05T16:35:28+00:00",
-  "antall_situasjoner": 72844,
-  "antall_rader": 77464,
+  "oppdatert": "2026-12-05T16:40:32+00:00",
+  "antall_situasjoner": 72847,
+  "antall_rader": 77467,
   "samler_siden": "2026-09-09T09:51:35+00:00",
-  "sist_sett": "2026-12-05T16:35:28+00:00",
+  "sist_sett": "2026-12-05T16:40:31+00:00",
   "tapte_vogner": 19626,
   "uten_oppgitt_grunn": 610,
   "kun_informasjon": 8470,
   "per_selskap": {
-    "GCO": 25798,
+    "GCO": 25800,
     "NSB": 16442,
     "RUT": 9907,
     "MOR": 5625,
@@ -31,7 +31,7 @@
     "NBU": 34,
     "FJL": 29,
     "OST": 18,
-    "BFO": 16,
+    "BFO": 17,
     "VKT": 7,
     "NWY": 2,
     "VIL": 1
