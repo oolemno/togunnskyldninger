@@ -1,9 +1,9 @@
 {
-  "oppdatert": "2026-12-05T22:49:44+00:00",
-  "antall_situasjoner": 72954,
-  "antall_rader": 77577,
+  "oppdatert": "2026-12-05T23:04:53+00:00",
+  "antall_situasjoner": 72955,
+  "antall_rader": 77578,
   "samler_siden": "2026-09-09T09:51:35+00:00",
-  "sist_sett": "2026-12-05T22:49:43+00:00",
+  "sist_sett": "2026-12-05T23:04:52+00:00",
   "tapte_vogner": 19626,
   "uten_oppgitt_grunn": 610,
   "kun_informasjon": 8472,
@@ -24,7 +24,7 @@
     "VOT": 291,
     "AKT": 179,
     "INN": 178,
-    "SJN": 97,
+    "SJN": 98,
     "TEL": 96,
     "BRA": 73,
     "VYB": 46,
@@ -40,7 +40,7 @@
     "faerre_vogner": 4904,
     "innstilt": 4183,
     "forsinket": 1737,
-    "buss_for_tog": 1163
+    "buss_for_tog": 1164
   },
   "uten_grunn_per_paavirkning": {
     "innstilt": 573,
