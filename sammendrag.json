@@ -1,15 +1,15 @@
 {
-  "oppdatert": "2026-12-08T21:26:27+00:00",
-  "antall_situasjoner": 75735,
-  "antall_rader": 80497,
+  "oppdatert": "2026-12-08T21:31:32+00:00",
+  "antall_situasjoner": 75741,
+  "antall_rader": 80503,
   "samler_siden": "2026-09-09T09:51:35+00:00",
-  "sist_sett": "2026-12-08T21:26:26+00:00",
+  "sist_sett": "2026-12-08T21:31:31+00:00",
   "tapte_vogner": 20737,
   "uten_oppgitt_grunn": 634,
-  "kun_informasjon": 8668,
+  "kun_informasjon": 8669,
   "per_selskap": {
     "GCO": 26892,
-    "NSB": 17054,
+    "NSB": 17060,
     "RUT": 10200,
     "MOR": 5881,
     "SKY": 3292,
@@ -38,7 +38,7 @@
   },
   "paavirkning": {
     "faerre_vogner": 5180,
-    "innstilt": 4291,
+    "innstilt": 4296,
     "forsinket": 1787,
     "buss_for_tog": 1175
   },
@@ -47,7 +47,7 @@
     "faerre_vogner": 37
   },
   "arsaker_uplanlagt": {
-    "vi mangler et togsett": 5741,
+    "vi mangler et togsett": 5746,
     "en signalfeil": 1169,
     "en tidligere stans": 539,
     "vi mangler personell": 409,
