@@ -1,18 +1,18 @@
 {
-  "oppdatert": "2026-12-10T05:30:33+00:00",
-  "antall_situasjoner": 77012,
-  "antall_rader": 81815,
+  "oppdatert": "2026-12-10T05:35:39+00:00",
+  "antall_situasjoner": 77016,
+  "antall_rader": 81819,
   "samler_siden": "2026-09-09T09:51:35+00:00",
-  "sist_sett": "2026-12-10T05:30:32+00:00",
+  "sist_sett": "2026-12-10T05:35:38+00:00",
   "tapte_vogner": 21182,
   "uten_oppgitt_grunn": 637,
   "kun_informasjon": 8759,
   "per_selskap": {
-    "GCO": 27363,
-    "NSB": 17340,
+    "GCO": 27364,
+    "NSB": 17342,
     "RUT": 10382,
     "MOR": 5978,
-    "SKY": 3351,
+    "SKY": 3352,
     "KOL": 3128,
     "VYG": 2664,
     "ATB": 1821,
@@ -38,7 +38,7 @@
   },
   "paavirkning": {
     "faerre_vogner": 5293,
-    "innstilt": 4349,
+    "innstilt": 4351,
     "forsinket": 1813,
     "buss_for_tog": 1178
   },
@@ -68,7 +68,7 @@
     "feil på en kjøreledning": 30,
     "det har gått et ras på strekningen": 25,
     "en feil i kommunikasjonssystemet": 24,
-    "andre tog er innstilt": 10,
+    "andre tog er innstilt": 11,
     "foregående tog er innstilt": 6,
     "planlagt vedlikehold på strekningen er forsinket": 3,
     "bane nor jobber på sporet": 2,
@@ -80,7 +80,8 @@
     "feil avgangsspor på avgangsskjermene": 1,
     "utfordrende værforhold": 1,
     "t-banestenging i oslo 19": 1,
-    "vi venter på kunder fra vy buss": 1
+    "vi venter på kunder fra vy buss": 1,
+    "andre tog innstilt": 1
   },
   "arsaker_planlagt": {
     "vedlikeholdsarbeid": 4
