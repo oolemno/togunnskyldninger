@@ -1,15 +1,15 @@
 {
-  "oppdatert": "2026-12-11T21:39:53+00:00",
-  "antall_situasjoner": 79532,
-  "antall_rader": 84440,
+  "oppdatert": "2026-12-11T21:45:16+00:00",
+  "antall_situasjoner": 79537,
+  "antall_rader": 84445,
   "samler_siden": "2026-09-09T09:51:35+00:00",
-  "sist_sett": "2026-12-11T21:39:52+00:00",
+  "sist_sett": "2026-12-11T21:45:15+00:00",
   "tapte_vogner": 21751,
   "uten_oppgitt_grunn": 644,
-  "kun_informasjon": 8977,
+  "kun_informasjon": 8979,
   "per_selskap": {
-    "GCO": 28044,
-    "NSB": 17821,
+    "GCO": 28045,
+    "NSB": 17825,
     "RUT": 10580,
     "MOR": 6287,
     "SKY": 3558,
@@ -38,7 +38,7 @@
   },
   "paavirkning": {
     "faerre_vogner": 5438,
-    "innstilt": 4450,
+    "innstilt": 4452,
     "forsinket": 1856,
     "buss_for_tog": 1198
   },
@@ -53,7 +53,7 @@
     "vi mangler personell": 425,
     "arbeid på sporet": 352,
     "en teknisk feil med toget": 329,
-    "toget er forsinket": 292,
+    "toget er forsinket": 293,
     "togsettet vi trenger er forsinket": 292,
     "andre tog på strekningen er forsinket": 241,
     "streik": 203,
@@ -81,7 +81,8 @@
     "utfordrende værforhold": 1,
     "t-banestenging i oslo 19": 1,
     "vi venter på kunder fra vy buss": 1,
-    "andre tog innstilt": 1
+    "andre tog innstilt": 1,
+    "toget er forsinket etter bistand av ambulanse": 1
   },
   "arsaker_planlagt": {
     "vedlikeholdsarbeid": 3
