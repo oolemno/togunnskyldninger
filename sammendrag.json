@@ -1,15 +1,15 @@
 {
-  "oppdatert": "2026-12-18T19:22:14+00:00",
-  "antall_situasjoner": 87848,
-  "antall_rader": 93113,
+  "oppdatert": "2026-12-18T19:27:20+00:00",
+  "antall_situasjoner": 87851,
+  "antall_rader": 93117,
   "samler_siden": "2026-09-09T09:51:35+00:00",
-  "sist_sett": "2026-12-18T19:22:13+00:00",
+  "sist_sett": "2026-12-18T19:27:19+00:00",
   "tapte_vogner": 24333,
   "uten_oppgitt_grunn": 682,
   "kun_informasjon": 9507,
   "per_selskap": {
-    "GCO": 30731,
-    "NSB": 19304,
+    "GCO": 30733,
+    "NSB": 19305,
     "RUT": 12006,
     "MOR": 7190,
     "SKY": 3889,
@@ -40,7 +40,7 @@
   "paavirkning": {
     "faerre_vogner": 6087,
     "innstilt": 4675,
-    "forsinket": 2024,
+    "forsinket": 2025,
     "buss_for_tog": 1250
   },
   "uten_grunn_per_paavirkning": {
@@ -55,7 +55,7 @@
     "en teknisk feil med toget": 359,
     "arbeid på sporet": 352,
     "toget er forsinket": 320,
-    "togsettet vi trenger er forsinket": 319,
+    "togsettet vi trenger er forsinket": 320,
     "andre tog på strekningen er forsinket": 266,
     "streik": 203,
     "en feil på sporet": 163,
