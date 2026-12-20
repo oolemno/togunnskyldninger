@@ -1,14 +1,14 @@
 {
-  "oppdatert": "2026-12-20T23:07:27+00:00",
-  "antall_situasjoner": 89092,
-  "antall_rader": 94448,
+  "oppdatert": "2026-12-20T23:12:32+00:00",
+  "antall_situasjoner": 89099,
+  "antall_rader": 94455,
   "samler_siden": "2026-09-09T09:51:35+00:00",
-  "sist_sett": "2026-12-20T23:07:26+00:00",
+  "sist_sett": "2026-12-20T23:12:31+00:00",
   "tapte_vogner": 24348,
-  "uten_oppgitt_grunn": 689,
+  "uten_oppgitt_grunn": 690,
   "kun_informasjon": 9634,
   "per_selskap": {
-    "GCO": 31350,
+    "GCO": 31356,
     "NSB": 19559,
     "RUT": 12138,
     "MOR": 7247,
@@ -21,7 +21,7 @@
     "TRO": 884,
     "FIN": 877,
     "VOT": 584,
-    "GOA": 433,
+    "GOA": 434,
     "AKT": 213,
     "INN": 208,
     "SJN": 107,
@@ -39,12 +39,12 @@
   },
   "paavirkning": {
     "faerre_vogner": 6090,
-    "innstilt": 4758,
+    "innstilt": 4759,
     "forsinket": 2075,
     "buss_for_tog": 1313
   },
   "uten_grunn_per_paavirkning": {
-    "innstilt": 652,
+    "innstilt": 653,
     "faerre_vogner": 37
   },
   "arsaker_uplanlagt": {
