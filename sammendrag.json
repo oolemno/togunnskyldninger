@@ -1,14 +1,14 @@
 {
-  "oppdatert": "2026-12-21T07:31:28+00:00",
-  "antall_situasjoner": 89378,
-  "antall_rader": 94778,
+  "oppdatert": "2026-12-21T07:36:33+00:00",
+  "antall_situasjoner": 89381,
+  "antall_rader": 94783,
   "samler_siden": "2026-09-09T09:51:35+00:00",
-  "sist_sett": "2026-12-21T07:31:26+00:00",
+  "sist_sett": "2026-12-21T07:36:32+00:00",
   "tapte_vogner": 24562,
   "uten_oppgitt_grunn": 700,
-  "kun_informasjon": 9661,
+  "kun_informasjon": 9660,
   "per_selskap": {
-    "GCO": 31454,
+    "GCO": 31457,
     "NSB": 19673,
     "RUT": 12160,
     "MOR": 7257,
@@ -41,7 +41,7 @@
     "faerre_vogner": 6147,
     "innstilt": 4792,
     "forsinket": 2081,
-    "buss_for_tog": 1316
+    "buss_for_tog": 1317
   },
   "uten_grunn_per_paavirkning": {
     "innstilt": 663,
