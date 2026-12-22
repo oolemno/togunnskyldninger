@@ -1,23 +1,23 @@
 {
-  "oppdatert": "2026-12-22T11:04:24+00:00",
-  "antall_situasjoner": 90976,
-  "antall_rader": 96527,
+  "oppdatert": "2026-12-22T11:14:34+00:00",
+  "antall_situasjoner": 90987,
+  "antall_rader": 96538,
   "samler_siden": "2026-09-09T09:51:35+00:00",
-  "sist_sett": "2026-12-22T11:04:23+00:00",
+  "sist_sett": "2026-12-22T11:14:33+00:00",
   "tapte_vogner": 25190,
   "uten_oppgitt_grunn": 709,
   "kun_informasjon": 9815,
   "per_selskap": {
-    "GCO": 31884,
-    "NSB": 20139,
+    "GCO": 31891,
+    "NSB": 20140,
     "RUT": 12444,
-    "MOR": 7408,
+    "MOR": 7409,
     "SKY": 3950,
     "KOL": 3896,
     "VYG": 2847,
     "ATB": 2585,
     "NOR": 1161,
-    "FLT": 940,
+    "FLT": 942,
     "FIN": 910,
     "TRO": 892,
     "VOT": 592,
@@ -39,8 +39,8 @@
   },
   "paavirkning": {
     "faerre_vogner": 6305,
-    "innstilt": 4889,
-    "forsinket": 2132,
+    "innstilt": 4890,
+    "forsinket": 2134,
     "buss_for_tog": 1339
   },
   "uten_grunn_per_paavirkning": {
@@ -83,7 +83,8 @@
     "t-banestenging i oslo 19": 1,
     "vi venter på kunder fra vy buss": 1,
     "andre tog innstilt": 1,
-    "toget er forsinket etter bistand av ambulanse": 1
+    "toget er forsinket etter bistand av ambulanse": 1,
+    "tog fra oslo s kl 1404 stopper ekstra på tøyen, snippen, movatn, åneby, varingskollen og hakadal": 1
   },
   "arsaker_planlagt": {
     "vedlikeholdsarbeid": 3
