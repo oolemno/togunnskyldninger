@@ -1,16 +1,16 @@
 {
-  "oppdatert": "2026-12-23T10:33:32+00:00",
-  "antall_situasjoner": 91877,
-  "antall_rader": 97465,
+  "oppdatert": "2026-12-23T10:38:39+00:00",
+  "antall_situasjoner": 91881,
+  "antall_rader": 97469,
   "samler_siden": "2026-09-09T09:51:35+00:00",
-  "sist_sett": "2026-12-23T10:33:31+00:00",
+  "sist_sett": "2026-12-23T10:38:37+00:00",
   "tapte_vogner": 25607,
   "uten_oppgitt_grunn": 718,
   "kun_informasjon": 9885,
   "per_selskap": {
-    "GCO": 32286,
-    "NSB": 20388,
-    "RUT": 12510,
+    "GCO": 32287,
+    "NSB": 20389,
+    "RUT": 12512,
     "MOR": 7477,
     "SKY": 3959,
     "KOL": 3949,
@@ -41,7 +41,7 @@
   "paavirkning": {
     "faerre_vogner": 6414,
     "innstilt": 4935,
-    "forsinket": 2163,
+    "forsinket": 2164,
     "buss_for_tog": 1340
   },
   "uten_grunn_per_paavirkning": {
@@ -72,8 +72,8 @@
     "en feil i kommunikasjonssystemet": 24,
     "andre tog er innstilt": 11,
     "foregående tog er innstilt": 6,
+    "et tre har falt over sporet": 4,
     "planlagt vedlikehold på strekningen er forsinket": 3,
-    "et tre har falt over sporet": 3,
     "bane nor jobber på sporet": 2,
     "vi må bytte personell": 2,
     "et kjøretøy sperrer sporet": 1,
