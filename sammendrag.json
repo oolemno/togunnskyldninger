@@ -1,9 +1,9 @@
 {
-  "oppdatert": "2026-12-23T20:11:01+00:00",
+  "oppdatert": "2026-12-23T20:16:08+00:00",
   "antall_situasjoner": 92374,
-  "antall_rader": 97984,
+  "antall_rader": 97985,
   "samler_siden": "2026-09-09T09:51:35+00:00",
-  "sist_sett": "2026-12-23T20:10:59+00:00",
+  "sist_sett": "2026-12-23T20:16:06+00:00",
   "tapte_vogner": 25700,
   "uten_oppgitt_grunn": 722,
   "kun_informasjon": 9962,
@@ -50,7 +50,7 @@
   },
   "arsaker_uplanlagt": {
     "vi mangler et togsett": 7339,
-    "en signalfeil": 1206,
+    "en signalfeil": 1205,
     "en tidligere stans": 703,
     "vi mangler personell": 449,
     "en teknisk feil med toget": 387,
