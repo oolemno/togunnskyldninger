@@ -1,15 +1,15 @@
 {
-  "oppdatert": "2026-12-27T23:26:34+00:00",
-  "antall_situasjoner": 93964,
-  "antall_rader": 99663,
+  "oppdatert": "2026-12-27T23:31:41+00:00",
+  "antall_situasjoner": 93966,
+  "antall_rader": 99665,
   "samler_siden": "2026-09-09T09:51:35+00:00",
-  "sist_sett": "2026-12-27T23:26:33+00:00",
+  "sist_sett": "2026-12-27T23:31:39+00:00",
   "tapte_vogner": 25752,
   "uten_oppgitt_grunn": 729,
-  "kun_informasjon": 10057,
+  "kun_informasjon": 10059,
   "per_selskap": {
     "GCO": 33606,
-    "NSB": 20665,
+    "NSB": 20667,
     "RUT": 12652,
     "MOR": 7550,
     "KOL": 3995,
@@ -49,7 +49,7 @@
     "faerre_vogner": 37
   },
   "arsaker_uplanlagt": {
-    "vi mangler et togsett": 7363,
+    "vi mangler et togsett": 7364,
     "en signalfeil": 1206,
     "en tidligere stans": 717,
     "vi mangler personell": 450,
