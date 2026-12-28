@@ -1,9 +1,9 @@
 {
-  "oppdatert": "2026-12-28T15:30:59+00:00",
-  "antall_situasjoner": 94707,
-  "antall_rader": 100453,
+  "oppdatert": "2026-12-28T15:36:06+00:00",
+  "antall_situasjoner": 94711,
+  "antall_rader": 100457,
   "samler_siden": "2026-09-09T09:51:35+00:00",
-  "sist_sett": "2026-12-28T15:30:58+00:00",
+  "sist_sett": "2026-12-28T15:36:05+00:00",
   "tapte_vogner": 26101,
   "uten_oppgitt_grunn": 733,
   "kun_informasjon": 10122,
@@ -13,11 +13,11 @@
     "RUT": 12708,
     "MOR": 7585,
     "KOL": 4007,
-    "SKY": 4000,
+    "SKY": 4001,
     "VYG": 2863,
     "ATB": 2710,
-    "NOR": 1247,
-    "FLT": 986,
+    "NOR": 1248,
+    "FLT": 988,
     "FIN": 975,
     "TRO": 922,
     "VOT": 595,
@@ -41,7 +41,7 @@
   "paavirkning": {
     "faerre_vogner": 6527,
     "innstilt": 5006,
-    "forsinket": 2241,
+    "forsinket": 2243,
     "buss_for_tog": 1347
   },
   "uten_grunn_per_paavirkning": {
