@@ -1,11 +1,11 @@
 {
-  "oppdatert": "2026-12-30T22:19:35+00:00",
+  "oppdatert": "2026-12-30T22:39:49+00:00",
   "antall_situasjoner": 96575,
-  "antall_rader": 102418,
+  "antall_rader": 102419,
   "samler_siden": "2026-09-09T09:51:35+00:00",
-  "sist_sett": "2026-12-30T22:19:34+00:00",
+  "sist_sett": "2026-12-30T22:39:48+00:00",
   "tapte_vogner": 26916,
-  "uten_oppgitt_grunn": 735,
+  "uten_oppgitt_grunn": 736,
   "kun_informasjon": 10264,
   "per_selskap": {
     "GCO": 34816,
@@ -45,7 +45,7 @@
     "buss_for_tog": 1372
   },
   "uten_grunn_per_paavirkning": {
-    "innstilt": 696,
+    "innstilt": 697,
     "faerre_vogner": 39
   },
   "arsaker_uplanlagt": {
@@ -59,7 +59,7 @@
     "toget er forsinket": 341,
     "andre tog på strekningen er forsinket": 286,
     "streik": 203,
-    "en feil på sporet": 176,
+    "en feil på sporet": 175,
     "et tog har sporet av": 150,
     "feil på en sporveksel": 143,
     "et tog sperrer sporet": 126,
